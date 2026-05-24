@@ -3,7 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
+    "generate:site-assets": "node scripts/generate-static-assets.mjs",
+    "validate:content": "node scripts/validate-content.mjs",
     "dev": "next dev --turbopack",
+    "prebuild": "npm run validate:content && npm run generate:site-assets",
     "build": "next build",
     "start": "next start",
     "lint": "next lint"

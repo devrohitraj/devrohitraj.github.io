@@ -23,6 +23,20 @@ export default function BlogPage() {
             Thoughts, deep dives, and practical guides on AI engineering,
             large language models, and building intelligent systems.
           </p>
+          <div className="mt-6 flex items-center gap-4 flex-wrap">
+            <Link
+              href="/search"
+              className="text-sm text-[var(--color-text-accent)] hover:text-[var(--color-accent-secondary)] transition-colors"
+            >
+              Search the site →
+            </Link>
+            <Link
+              href="/feed.xml"
+              className="text-sm text-[var(--color-text-accent)] hover:text-[var(--color-accent-secondary)] transition-colors"
+            >
+              RSS feed →
+            </Link>
+          </div>
         </div>
 
         {/* Posts List */}

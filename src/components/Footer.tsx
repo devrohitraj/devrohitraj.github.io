@@ -1,5 +1,13 @@
 import Link from "next/link";
 
+const quickLinks = [
+  { href: "/projects", label: "Projects" },
+  { href: "/research", label: "Research" },
+  { href: "/blog", label: "Blog" },
+  { href: "/search", label: "Search" },
+  { href: "/feed.xml", label: "RSS Feed" },
+];
+
 const socialLinks = [
   {
     label: "GitHub",
@@ -38,9 +46,8 @@ export default function Footer() {
   return (
     <footer className="border-t border-[var(--color-border)] bg-[var(--color-bg-secondary)]">
       <div className="max-w-6xl mx-auto px-6 py-12">
-        <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-          {/* Branding */}
-          <div className="flex flex-col items-center md:items-start gap-2">
+        <div className="grid grid-cols-1 md:grid-cols-[1.2fr_0.8fr_0.8fr] gap-8">
+          <div className="flex flex-col gap-2">
             <Link
               href="/"
               className="text-lg font-bold tracking-tight gradient-text"
@@ -48,24 +55,61 @@ export default function Footer() {
               Rohit Raj
             </Link>
             <p className="text-sm text-[var(--color-text-muted)]">
-              Senior AI Engineer · Building intelligent systems
+              Senior AI Engineer building LLM systems, AI workflows, and production ML in
+              regulated environments.
             </p>
+            <div className="flex items-center gap-3 pt-2">
+              {socialLinks.map((social) => (
+                <a
+                  key={social.label}
+                  href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[var(--color-text-muted)] hover:text-[var(--color-accent-secondary)] transition-colors duration-200"
+                  aria-label={social.label}
+                >
+                  {social.icon}
+                </a>
+              ))}
+            </div>
           </div>
 
-          {/* Social Links */}
-          <div className="flex items-center gap-4">
-            {socialLinks.map((social) => (
+          <div>
+            <p className="text-sm font-semibold text-[var(--color-text-primary)] mb-3">
+              Explore
+            </p>
+            <div className="flex flex-col gap-2">
+              {quickLinks.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className="text-sm text-[var(--color-text-muted)] hover:text-[var(--color-text-primary)] transition-colors"
+                >
+                  {link.label}
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <p className="text-sm font-semibold text-[var(--color-text-primary)] mb-3">
+              Contact
+            </p>
+            <div className="flex flex-col gap-2 text-sm text-[var(--color-text-muted)]">
               <a
-                key={social.label}
-                href={social.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[var(--color-text-muted)] hover:text-[var(--color-accent-secondary)] transition-colors duration-200"
-                aria-label={social.label}
+                href="mailto:devrohitraj@gmail.com"
+                className="hover:text-[var(--color-text-primary)] transition-colors"
               >
-                {social.icon}
+                devrohitraj@gmail.com
               </a>
-            ))}
+              <a
+                href="/files/Rohit_Resume.pdf"
+                className="hover:text-[var(--color-text-primary)] transition-colors"
+              >
+                Download resume
+              </a>
+              <span>Available for conversations on AI systems, LLMs, and engineering.</span>
+            </div>
           </div>
         </div>
 

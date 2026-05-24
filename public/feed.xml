@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Rohit Raj</title>
+    <link>https://devrohitraj.github.io</link>
+    <description>Projects, research notes, and AI engineering writing from Rohit Raj.</description>
+    <language>en-us</language>
+
+    <item>
+      <title>Agentic Workflows in Fintech: Orchestrating LLM Agents for Autonomous Decision-Making</title>
+      <link>https://devrohitraj.github.io/blog/agentic-workflows-fintech</link>
+      <guid>https://devrohitraj.github.io/blog/agentic-workflows-fintech</guid>
+      <pubDate>Tue, 10 Mar 2026 00:00:00 GMT</pubDate>
+      <description>How autonomous AI agents are transforming financial services — from loan underwriting to fraud investigation — and the architectural patterns that make them production-ready.</description>
+    </item>
+
+    <item>
+      <title>Prompt Engineering for Production: Beyond Basic Prompts</title>
+      <link>https://devrohitraj.github.io/blog/prompt-engineering-production</link>
+      <guid>https://devrohitraj.github.io/blog/prompt-engineering-production</guid>
+      <pubDate>Sun, 08 Mar 2026 00:00:00 GMT</pubDate>
+      <description>Moving past toy prompts — a systematic guide to prompt design patterns, reliability techniques, and testing strategies for production LLM applications.</description>
+    </item>
+
+    <item>
+      <title>Vector Databases Demystified: Choosing the Right One for Your AI Stack</title>
+      <link>https://devrohitraj.github.io/blog/vector-databases-comparison</link>
+      <guid>https://devrohitraj.github.io/blog/vector-databases-comparison</guid>
+      <pubDate>Thu, 05 Mar 2026 00:00:00 GMT</pubDate>
+      <description>A practical comparison of Pinecone, Weaviate, Qdrant, pgvector, and Chroma — covering indexing algorithms, performance tradeoffs, and when to use each.</description>
+    </item>
+
+    <item>
+      <title>MLOps in 2026: The Toolchain That Actually Works</title>
+      <link>https://devrohitraj.github.io/blog/mlops-toolchain-2026</link>
+      <guid>https://devrohitraj.github.io/blog/mlops-toolchain-2026</guid>
+      <pubDate>Sat, 28 Feb 2026 00:00:00 GMT</pubDate>
+      <description>A pragmatic overview of the modern MLOps stack — from experiment tracking and model registry to serving, monitoring, and retraining pipelines.</description>
+    </item>
+
+    <item>
+      <title>Scaling LLM Inference at Enterprise Scale: Lessons from Production</title>
+      <link>https://devrohitraj.github.io/blog/scaling-llm-inference</link>
+      <guid>https://devrohitraj.github.io/blog/scaling-llm-inference</guid>
+      <pubDate>Wed, 25 Feb 2026 00:00:00 GMT</pubDate>
+      <description>A practitioner&apos;s guide to optimizing LLM inference for high-throughput, low-latency enterprise workloads — covering quantization, batching, caching, and speculative decoding.</description>
+    </item>
+
+    <item>
+      <title>Building a Production-Grade Text-to-SQL System</title>
+      <link>https://devrohitraj.github.io/blog/text-to-sql-production</link>
+      <guid>https://devrohitraj.github.io/blog/text-to-sql-production</guid>
+      <pubDate>Sun, 22 Feb 2026 00:00:00 GMT</pubDate>
+      <description>How to build a reliable natural language to SQL engine: schema awareness, query validation, error recovery, and safety guardrails for enterprise databases.</description>
+    </item>
+
+    <item>
+      <title>Transformer Attention Mechanisms: From Self-Attention to Flash Attention 3</title>
+      <link>https://devrohitraj.github.io/blog/transformer-attention-deep-dive</link>
+      <guid>https://devrohitraj.github.io/blog/transformer-attention-deep-dive</guid>
+      <pubDate>Wed, 18 Feb 2026 00:00:00 GMT</pubDate>
+      <description>A deep dive into transformer attention — the math, the memory bottleneck, and how Flash Attention 3 achieves 1.5–2x speedups through hardware-aware algorithm design.</description>
+    </item>
+
+    <item>
+      <title>Fraud Detection with Graph Neural Networks: Beyond Tabular Features</title>
+      <link>https://devrohitraj.github.io/blog/fraud-detection-gnn</link>
+      <guid>https://devrohitraj.github.io/blog/fraud-detection-gnn</guid>
+      <pubDate>Sat, 14 Feb 2026 00:00:00 GMT</pubDate>
+      <description>How graph neural networks capture transaction relationships that tabular ML misses — architecture, feature engineering, and deployment patterns for real-time fraud detection.</description>
+    </item>
+
+    <item>
+      <title>RAG Beyond the Basics: Advanced Retrieval Strategies for Financial Documents</title>
+      <link>https://devrohitraj.github.io/blog/rag-beyond-naive</link>
+      <guid>https://devrohitraj.github.io/blog/rag-beyond-naive</guid>
+      <pubDate>Tue, 10 Feb 2026 00:00:00 GMT</pubDate>
+      <description>Moving past naive RAG — advanced chunking, hybrid search, reranking, and evaluation strategies for building retrieval systems that work on complex financial documents.</description>
+    </item>
+
+    <item>
+      <title>Context Window Engineering: Making the Most of Long-Context LLMs</title>
+      <link>https://devrohitraj.github.io/blog/context-window-engineering</link>
+      <guid>https://devrohitraj.github.io/blog/context-window-engineering</guid>
+      <pubDate>Sun, 08 Feb 2026 00:00:00 GMT</pubDate>
+      <description>Practical strategies for working with 128K–1M token context windows — retrieval vs. stuffing tradeoffs, context compression, position bias, and structured context packing.</description>
+    </item>
+
+    <item>
+      <title>Responsible AI in Financial Services: From Principles to Practice</title>
+      <link>https://devrohitraj.github.io/blog/responsible-ai-fintech</link>
+      <guid>https://devrohitraj.github.io/blog/responsible-ai-fintech</guid>
+      <pubDate>Tue, 03 Feb 2026 00:00:00 GMT</pubDate>
+      <description>How to operationalize responsible AI in a regulated industry — fairness testing, model explainability, bias audits, and building the governance infrastructure that regulators actually want to see.</description>
+    </item>
+
+    <item>
+      <title>Evaluating LLM Systems: Metrics, Benchmarks &amp; Human-in-the-Loop</title>
+      <link>https://devrohitraj.github.io/blog/evaluating-llm-systems</link>
+      <guid>https://devrohitraj.github.io/blog/evaluating-llm-systems</guid>
+      <pubDate>Wed, 28 Jan 2026 00:00:00 GMT</pubDate>
+      <description>A framework for evaluating LLM-powered systems in production — covering automated metrics, human evaluation protocols, and continuous monitoring for enterprise applications.</description>
+    </item>
+
+    <item>
+      <title>Multi-Agent Systems: Designing Collaborative AI Architectures</title>
+      <link>https://devrohitraj.github.io/blog/multi-agent-systems-design</link>
+      <guid>https://devrohitraj.github.io/blog/multi-agent-systems-design</guid>
+      <pubDate>Sun, 25 Jan 2026 00:00:00 GMT</pubDate>
+      <description>How to architect multi-agent systems where specialized LLM agents collaborate, delegate, and critique each other — covering orchestration patterns, communication protocols, and failure modes.</description>
+    </item>
+
+    <item>
+      <title>Embeddings in Practice: From Word2Vec to Modern Sentence Transformers</title>
+      <link>https://devrohitraj.github.io/blog/embeddings-in-practice</link>
+      <guid>https://devrohitraj.github.io/blog/embeddings-in-practice</guid>
+      <pubDate>Tue, 20 Jan 2026 00:00:00 GMT</pubDate>
+      <description>A practical guide to text embeddings — understanding the math, choosing the right model, fine-tuning for domain adaptation, and common pitfalls in production embedding pipelines.</description>
+    </item>
+
+    <item>
+      <title>Fine-Tuning Domain-Specific LLMs: A Practitioner&apos;s Guide for Regulated Industries</title>
+      <link>https://devrohitraj.github.io/blog/fine-tuning-domain-llms</link>
+      <guid>https://devrohitraj.github.io/blog/fine-tuning-domain-llms</guid>
+      <pubDate>Thu, 15 Jan 2026 00:00:00 GMT</pubDate>
+      <description>End-to-end guide to fine-tuning LLMs for domain-specific tasks in regulated industries — covering data curation, LoRA/QLoRA, evaluation, and compliance considerations.</description>
+    </item>
+
+    <item>
+      <title>CI/CD for Machine Learning: Automating Model Validation and Deployment</title>
+      <link>https://devrohitraj.github.io/blog/cicd-for-machine-learning</link>
+      <guid>https://devrohitraj.github.io/blog/cicd-for-machine-learning</guid>
+      <pubDate>Mon, 12 Jan 2026 00:00:00 GMT</pubDate>
+      <description>Building a proper CI/CD pipeline for ML — automated model testing, data validation, performance regression checks, and safe deployment patterns including canary releases and shadow mode.</description>
+    </item>
+
+    <item>
+      <title>LLM Security: Defending Against Prompt Injection and Jailbreaks</title>
+      <link>https://devrohitraj.github.io/blog/llm-security-prompt-injection</link>
+      <guid>https://devrohitraj.github.io/blog/llm-security-prompt-injection</guid>
+      <pubDate>Mon, 05 Jan 2026 00:00:00 GMT</pubDate>
+      <description>A technical guide to LLM security threats — prompt injection, indirect injection, jailbreaks, data exfiltration, and the defensive architectures that actually work in production.</description>
+    </item>
+  </channel>
+</rss>

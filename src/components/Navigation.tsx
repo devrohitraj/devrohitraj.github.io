@@ -2,16 +2,26 @@
 
 import Link from "next/link";
 import { useState, useEffect } from "react";
+import { usePathname } from "next/navigation";
 
 const navLinks = [
   { href: "/", label: "Home" },
+  { href: "/projects", label: "Projects" },
+  { href: "/research", label: "Research" },
   { href: "/blog", label: "Blog" },
+  { href: "/search", label: "Search" },
   { href: "/about", label: "About" },
 ];
 
 export default function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const pathname = usePathname();
+
+  const isActive = (href: string) => {
+    if (href === "/") return pathname === "/";
+    return pathname === href || pathname.startsWith(`${href}/`);
+  };
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 20);
@@ -42,11 +52,21 @@ export default function Navigation() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm text-[var(--color-text-secondary)] hover:text-[var(--color-text-primary)] transition-colors duration-200 tracking-wide"
+              className={`text-sm transition-colors duration-200 tracking-wide ${
+                isActive(link.href)
+                  ? "text-[var(--color-text-primary)]"
+                  : "text-[var(--color-text-secondary)] hover:text-[var(--color-text-primary)]"
+              }`}
             >
               {link.label}
             </Link>
           ))}
+          <a
+            href="/files/Rohit_Resume.pdf"
+            className="rounded-full border border-[var(--color-border)] px-4 py-2 text-sm text-[var(--color-text-secondary)] hover:border-[var(--color-border-hover)] hover:text-[var(--color-text-primary)] transition-colors"
+          >
+            Resume
+          </a>
           <a
             href="https://github.com/devrohitraj"
             target="_blank"
@@ -106,11 +126,21 @@ export default function Navigation() {
               key={link.href}
               href={link.href}
               onClick={() => setIsOpen(false)}
-              className="text-sm text-[var(--color-text-secondary)] hover:text-[var(--color-text-primary)] transition-colors"
+              className={`text-sm transition-colors ${
+                isActive(link.href)
+                  ? "text-[var(--color-text-primary)]"
+                  : "text-[var(--color-text-secondary)] hover:text-[var(--color-text-primary)]"
+              }`}
             >
               {link.label}
             </Link>
           ))}
+          <a
+            href="/files/Rohit_Resume.pdf"
+            className="text-sm text-[var(--color-text-secondary)] hover:text-[var(--color-text-primary)] transition-colors"
+          >
+            Resume
+          </a>
         </div>
       </div>
     </nav>

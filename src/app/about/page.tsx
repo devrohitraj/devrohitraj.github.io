@@ -63,6 +63,12 @@ export default function AboutPage() {
           </p>
 
           <div className="mt-6 flex items-center gap-4 flex-wrap">
+            <Link
+              href="/projects"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-[var(--radius-button)] bg-[var(--color-bg-card)] border border-[var(--color-border)] text-sm text-[var(--color-text-secondary)] hover:border-[var(--color-border-hover)] hover:text-[var(--color-text-primary)] transition-all"
+            >
+              View Projects
+            </Link>
             <a
               href="/files/Rohit_Resume.pdf"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-[var(--radius-button)] bg-[var(--color-accent-primary)] text-white text-sm font-medium hover:brightness-110 transition-all shadow-lg shadow-indigo-500/20"
@@ -217,6 +223,12 @@ export default function AboutPage() {
             >
               Say hello
             </a>
+            <Link
+              href="/projects"
+              className="px-5 py-2.5 rounded-[var(--radius-button)] border border-[var(--color-border)] text-sm text-[var(--color-text-secondary)] hover:border-[var(--color-border-hover)] hover:text-[var(--color-text-primary)] transition-all"
+            >
+              View projects
+            </Link>
             <Link
               href="/blog"
               className="px-5 py-2.5 rounded-[var(--radius-button)] border border-[var(--color-border)] text-sm text-[var(--color-text-secondary)] hover:border-[var(--color-border-hover)] hover:text-[var(--color-text-primary)] transition-all"
